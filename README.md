@@ -1,15 +1,17 @@
-# Crypto Converter Widget icons
+# Asset icons
 
 WebP artwork for [Crypto Converter Widget](https://github.com/dejurin/crypto-converter-widget). This repository contains only the icons and their documentation.
 
 ## File layout
 
+The top-level directory identifies the image format. All current icons are under `webp/`.
+
 | Path | Contents |
 | --- | --- |
-| `assets/BTC.webp` | A named cryptocurrency icon |
-| `assets/USD.webp` | A fiat currency flag |
-| `assets/XAU.webp` | A precious metal icon |
-| `crypto/1/ccw-87251.webp` | An additional cryptocurrency icon indexed by asset ID |
+| `webp/assets/BTC.webp` | A named cryptocurrency icon |
+| `webp/assets/USD.webp` | A fiat currency flag |
+| `webp/assets/XAU.webp` | A precious metal icon |
+| `webp/crypto/1/ccw-87251.webp` | An additional cryptocurrency icon indexed by asset ID |
 
 The 1,260 named files keep the widget's existing asset names and overrides. For example, Mantle uses `MANTLE.webp` and the Mongolian tugrik uses `MNT.webp`. The 11,091 additional files use the last decimal digit of the asset ID as their directory. The names are case-sensitive. Some assets have no artwork. Use a placeholder if an image is unavailable.
 
@@ -17,8 +19,8 @@ The 1,260 named files keep the widget's existing asset names and overrides. For 
 
 Examples using the main branch on jsDelivr
 
-- [Bitcoin](https://cdn.jsdelivr.net/gh/co-w-io/crypto-converter-widget-icons@main/assets/BTC.webp)
-- [Asset 87251](https://cdn.jsdelivr.net/gh/co-w-io/crypto-converter-widget-icons@main/crypto/1/ccw-87251.webp)
+- [Bitcoin](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BTC.webp)
+- [Asset 87251](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-87251.webp)
 
 For reproducible builds, replace `main` in the URL with the full commit SHA.
 
