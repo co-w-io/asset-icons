@@ -17,8 +17,8 @@ The 1,260 named files keep the widget's existing asset names and overrides. For 
 
 Examples using the main branch on jsDelivr
 
-- [Bitcoin](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget-icons@main/assets/BTC.webp)
-- [Asset 87251](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget-icons@main/crypto/1/ccw-87251.webp)
+- [Bitcoin](https://cdn.jsdelivr.net/gh/co-w-io/crypto-converter-widget-icons@main/assets/BTC.webp)
+- [Asset 87251](https://cdn.jsdelivr.net/gh/co-w-io/crypto-converter-widget-icons@main/crypto/1/ccw-87251.webp)
 
 For reproducible builds, replace `main` in the URL with the full commit SHA.
 
